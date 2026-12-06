@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+    <!-- Full-width top marquee bar -->
+    <div class="marquee-full-wrap">
+        <div class="marquee-inner">
+            <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
+                IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; &bull; &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; &bull; &nbsp;&nbsp; UITM SEGAMAT
+            </marquee>
+        </div>
+    </div>
+
+    <!-- Main page container matching biodata spacing -->
+    <div class="page-wrapper top-nav-layout">
+
+        <!-- Top navigation box: brand, single-row links, clock, and text size buttons -->
+        <header class="top-summary-box">
+            <div class="top-brand-stack">
+                <span class="brand-tag">NURUL HUSNA</span>
+                <span class="brand-code-plain">2024413404</span>
+            </div>
+
+            <nav class="top-nav-list" aria-label="Main navigation">
+                <a href="index.html" class="top-nav-link">HOME</a>
+                <a href="biodata.html" class="top-nav-link">BIODATA</a>
+                <a href="education.html" class="top-nav-link">EDUCATION</a>
+                <a href="experience.html" class="top-nav-link">EXPERIENCE</a>
+                <a href="family.html" class="top-nav-link">FAMILY</a>
+                <a href="gallery.html" class="top-nav-link active" aria-current="page">GALLERY</a>
+                <a href="contact.html" class="top-nav-link">CONTACT</a>
+            </nav>
+
+            <div class="top-controls">
+                <div class="clock-inline" aria-live="polite">
+                    <span id="date" class="clock-date-txt">Sun, 06 Dec 2026</span>
+                    <span class="clock-sep" aria-hidden="true">&bull;</span>
+                    <span id="time" class="clock-time-txt">04:00:00 AM</span>
+                </div>
+
+                <div class="dock-buttons" role="group" aria-label="Font size controls">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main content area -->
+        <main class="content-area">
+            <section id="gallery" class="section active-section">
+                <h2 class="page-section-title">&#10022; Memories</h2>
+
+                <div class="gallery-groups">
+                    <!-- Group 1: Me & Little Companions -->
+                    <div class="gallery-group">
+                        <h3 class="gallery-group-title">&#10022; Me &amp; Little Companions</h3>
+                        <div class="gallery-grid">
+                            <article class="polaroid-card tape-pink">
+                                <div class="polaroid-frame">
+                                    <img src="gallery1.jpg" alt="Photo 1" class="gallery-img" onclick="openLightbox(this.src, 'Photo 1')">
+                                </div>
+                                <p class="polaroid-note">Small me get ready to school.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery2.jpg" alt="Photo 2" class="gallery-img" onclick="openLightbox(this.src, 'Photo 2')">
+                                </div>
+                                <p class="polaroid-note">Meet cute horse.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-blue">
+                                <div class="polaroid-frame">
+                                    <img src="gallery3.jpg" alt="Photo 12" class="gallery-img" onclick="openLightbox(this.src, 'Photo 12')">
+                                </div>
+                                <p class="polaroid-note">Meet big elepant.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-pink">
+                                <div class="polaroid-frame">
+                                    <img src="gallery4.jpg" alt="Photo 13" class="gallery-img" onclick="openLightbox(this.src, 'Photo 13')">
+                                </div>
+                                <p class="polaroid-note">Back when I turned 14.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Group 2: Family -->
+                    <div class="gallery-group">
+                        <h3 class="gallery-group-title">&#10022; Family</h3>
+                        <div class="gallery-grid">
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery5.jpg" alt="Photo 3" class="gallery-img" onclick="openLightbox(this.src, 'Photo 3')">
+                                </div>
+                                <p class="polaroid-note">My forever family.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-pink">
+                                <div class="polaroid-frame">
+                                    <img src="gallery6.jpg" alt="Photo 4" class="gallery-img" onclick="openLightbox(this.src, 'Photo 4')">
+                                </div>
+                                <p class="polaroid-note">Trip to Zoo Johor.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-blue">
+                                <div class="polaroid-frame">
+                                    <img src="gallery7.jpeg" alt="Photo 5" class="gallery-img" onclick="openLightbox(this.src, 'Photo 5')">
+                                </div>
+                                <p class="polaroid-note">Big family in the house.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery8.jpeg" alt="Photo 16" class="gallery-img" onclick="openLightbox(this.src, 'Photo 16')">
+                                </div>
+                                <p class="polaroid-note">Trip to Cameron Highlands.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Group 3: Friends & Classmates -->
+                    <div class="gallery-group">
+                        <h3 class="gallery-group-title">&#10022; Friends &amp; Classmates</h3>
+                        <div class="gallery-grid">
+                            <article class="polaroid-card tape-blue">
+                                <div class="polaroid-frame">
+                                    <img src="gallery9.jpg" alt="Photo 6" class="gallery-img" onclick="openLightbox(this.src, 'Photo 6')">
+                                </div>
+                                <p class="polaroid-note">Uitm classmates - JSI1105C.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-pink">
+                                <div class="polaroid-frame">
+                                    <img src="gallery10.jpg" alt="Photo 7" class="gallery-img" onclick="openLightbox(this.src, 'Photo 7')">
+                                </div>
+                                <p class="polaroid-note">Best friends.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery11.jpg" alt="Photo 8" class="gallery-img" onclick="openLightbox(this.src, 'Photo 8')">
+                                </div>
+                                <p class="polaroid-note">My friends.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-blue">
+                                <div class="polaroid-frame">
+                                    <img src="gallery12.jpg" alt="Photo 9" class="gallery-img" onclick="openLightbox(this.src, 'Photo 9')">
+                                </div>
+                                <p class="polaroid-note">Secondary friends.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Group 4: Internship & Video Memory -->
+                    <div class="gallery-group">
+                        <h3 class="gallery-group-title">&#10022; Internship</h3>
+                        <div class="gallery-grid">
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery13.jpg" alt="Photo 22" class="gallery-img" onclick="openLightbox(this.src, 'Photo 22')">
+                                </div>
+                                <p class="polaroid-note">My registration department boss and supervisor.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-pink">
+                                <div class="polaroid-frame">
+                                    <img src="gallery14.jpg" alt="Photo 23" class="gallery-img" onclick="openLightbox(this.src, 'Photo 23')">
+                                </div>
+                                <p class="polaroid-note">My sister2 during internship.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-blue">
+                                <div class="polaroid-frame">
+                                    <img src="gallery15.jpg" alt="Internship Photo 3" class="gallery-img" onclick="openLightbox(this.src, 'Internship Photo 3')">
+                                </div>
+                                <p class="polaroid-note">Attend Pejabat Tanah Kluang staff gathering.</p>
+                            </article>
+
+                            <article class="polaroid-card tape-gold">
+                                <div class="polaroid-frame">
+                                    <img src="gallery16.jpg" alt="Internship Photo 4" class="gallery-img" onclick="openLightbox(this.src, 'Internship Photo 4')">
+                                </div>
+                                <p class="polaroid-note">Participate during Independence Day.</p>
+                            </article>
+                        </div>
+
+                        <h3 class="gallery-group-title video-subtitle">&#10022; Video Memory</h3>
+                        <div class="gallery-grid video-grid">
+                            <article class="polaroid-card polaroid-card-video tape-blue">
+                                <div class="polaroid-frame">
+                                    <video controls class="gallery-video">
+                                        <source src="gallery17.mp4" type="video/mp4">
+                                        <source src="mov_bbb.ogg" type="video/ogg">
+                                        Your browser does not support HTML video.
+                                    </video>
+                                </div>
+                                <p class="polaroid-note">Trip to Kuala Lumpur with my friends.</p>
+                            </article>
+
+                            <article class="polaroid-card polaroid-card-video tape-pink">
+                                <div class="polaroid-frame">
+                                    <video controls class="gallery-video">
+                                        <source src="gallery18.mp4" type="video/mp4">
+                                        <source src="mov_bbb.ogg" type="video/ogg">
+                                        Your browser does not support HTML video.
+                                    </video>
+                                </div>
+                                <p class="polaroid-note">Join a night run with my best friends.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Previous & next section navigation + back-to-top button at bottom -->
+            <div class="bottom-nav-row">
+                <div class="bottom-section-links">
+                    <a href="family.html" class="prev-page-btn" onclick="goNextPage(event, 'family.html')">
+                        <span class="prev-page-arrow" aria-hidden="true">&larr;</span>
+                        <span class="prev-page-label">Previous Section</span>
+                        <span class="prev-page-title">Family</span>
+                    </a>
+
+                    <a href="contact.html" class="next-page-btn" onclick="goNextPage(event, 'contact.html')">
+                        <span class="next-page-label">Next Section</span>
+                        <span class="next-page-title">Contact</span>
+                        <span class="next-page-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="top-arrow-wrap">
+                    <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                        &uarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Lightbox modal for original photo size -->
+    <div id="photo-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Full size photo preview" onclick="closeLightbox(event)">
+        <div class="lightbox-box" onclick="event.stopPropagation()">
+            <button type="button" class="lightbox-close" onclick="closeLightbox()" title="Close preview" aria-label="Close preview">&times;</button>
+            <img id="lightbox-img" src="" alt="" class="lightbox-original-img">
+        </div>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+            const dayName = days[now.getDay()];
+            const dayNum = String(now.getDate()).padStart(2, '0');
+            const monthName = months[now.getMonth()];
+            const yearNum = now.getFullYear();
+
+            const hours24 = now.getHours();
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const ampm = hours24 >= 12 ? 'PM' : 'AM';
+
+            let hours12 = hours24 % 12;
+            if (hours12 === 0) hours12 = 12;
+            const hoursStr = String(hours12).padStart(2, '0');
+
+            const dateEl = document.getElementById('date');
+            const timeEl = document.getElementById('time');
+
+            if (dateEl) {
+                dateEl.textContent = `${dayName}, ${dayNum} ${monthName} ${yearNum}`;
+            }
+            if (timeEl) {
+                timeEl.textContent = `${hoursStr}:${minutes}:${seconds} ${ampm}`;
+            }
+        }
+
+        function openLightbox(src, altText) {
+            const overlay = document.getElementById('photo-lightbox');
+            const imgEl = document.getElementById('lightbox-img');
+
+            if (!overlay || !imgEl) return;
+            imgEl.src = src;
+            imgEl.alt = altText || 'Gallery photo';
+            overlay.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const overlay = document.getElementById('photo-lightbox');
+            const imgEl = document.getElementById('lightbox-img');
+            if (!overlay) return;
+
+            overlay.classList.remove('is-open');
+            document.body.style.overflow = '';
+            if (imgEl) imgEl.src = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+
+        let currentFontPercent = 90;
+        function changeFontSize(step) {
+            currentFontPercent = Math.min(130, Math.max(75, currentFontPercent + (step * 10)));
+            document.documentElement.style.fontSize = currentFontPercent + '%';
+        }
+
+        function resetFontSize() {
+            currentFontPercent = 90;
+            document.documentElement.style.fontSize = '90%';
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function goNextPage(event, targetUrl) {
+            event.preventDefault();
+            document.body.classList.add('slide-next-out');
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 260);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.documentElement.style.fontSize = '90%';
+            updateClock();
+            setInterval(updateClock, 1000);
+        });
+    </script>
+
+</body>
+</html>
