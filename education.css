@@ -1,0 +1,770 @@
+/* Base page reset and typography */
+html {
+    font-size: 90%;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    transition: opacity 0.26s ease, transform 0.26s ease;
+}
+
+body.slide-next-out {
+    opacity: 0;
+    transform: translateX(-14px);
+}
+
+.edu-wrapper,
+.edu-wrapper *,
+.top-summary-box,
+.top-summary-box *,
+.marquee-full-wrap,
+.marquee-full-wrap * {
+    box-sizing: border-box;
+}
+
+/* Top marquee bar */
+.marquee-full-wrap {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(24, 7, 22, 0.88);
+    border-top: 1px solid rgba(255, 224, 245, 0.18);
+    border-bottom: 1px solid rgba(255, 224, 245, 0.22);
+    box-shadow: 0 6px 20px rgba(15, 3, 14, 0.28);
+}
+
+.marquee-inner {
+    width: 100%;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 0.42rem 1.125rem;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.top-marquee {
+    display: block;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #f5d3a8;
+}
+
+/* Top summary box, brand stack, navigation, clock, and text size controls */
+.top-summary-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: rgba(34, 10, 31, 0.88);
+    border: 1px solid rgba(255, 224, 245, 0.2);
+    border-radius: 1.25rem;
+    padding: 0.85rem 1.25rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 10px 24px rgba(12, 2, 11, 0.35);
+}
+
+.top-brand-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.brand-tag {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #f4b8e4;
+}
+
+.brand-code-plain {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #f5d3a8;
+}
+
+.top-nav-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.top-nav-link {
+    display: inline-block;
+    padding: 0.42rem 0.72rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5cce0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.top-nav-link:hover,
+.top-nav-link:focus-visible {
+    background: rgba(244, 184, 228, 0.15);
+    color: #fdf6fb;
+}
+
+.top-nav-link.active {
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    color: #240821;
+}
+
+.top-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+
+.clock-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(46, 14, 42, 0.92);
+    border: 1px dashed rgba(245, 211, 168, 0.35);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fdf6fb;
+}
+
+.clock-date-txt {
+    color: #f5d3a8;
+    font-weight: 400;
+}
+
+.clock-sep {
+    color: #f4b8e4;
+}
+
+.clock-time-txt {
+    color: #fdf6fb;
+    font-variant-numeric: tabular-nums;
+}
+
+.dock-buttons {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.font-btn {
+    padding: 0.32rem 0.6rem;
+    border-radius: 0.55rem;
+    border: 1px solid rgba(255, 224, 245, 0.22);
+    background: rgba(255, 255, 255, 0.06);
+    color: #fdf6fb;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.font-btn:hover,
+.font-btn:focus-visible {
+    background: rgba(244, 184, 228, 0.18);
+    border-color: #f4b8e4;
+    color: #f5d3a8;
+}
+
+.font-btn:active {
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    color: #240821;
+}
+
+/* Section layout and heading */
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.35rem;
+}
+
+.page-section-title {
+    margin: 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px dashed rgba(255, 224, 245, 0.2);
+    font-family: 'Brush Script MT', cursive;
+    font-size: 2.85rem;
+    font-weight: 600;
+    line-height: 1.1;
+    color: #fdf6fb;
+}
+
+/* Education main container and quote */
+.edu-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: rgba(24, 6, 22, 0.9);
+    border: 1px solid rgba(255, 224, 245, 0.22);
+    border-radius: 1.25rem;
+    padding: 1.45rem 1.6rem;
+    box-shadow: 0 12px 26px rgba(10, 2, 9, 0.45);
+}
+
+.edu-top-quote {
+    margin: 0 0 1rem;
+    padding: 0.65rem 0.95rem;
+    border-radius: 0.8rem;
+    background: linear-gradient(135deg, rgba(82, 26, 76, 0.92), rgba(56, 17, 52, 0.94));
+    border: 1px dashed rgba(245, 211, 168, 0.52);
+    font-size: 0.875rem;
+    font-style: italic;
+    color: #f5d3a8;
+    text-align: center;
+}
+
+/* Education journey flowchart */
+.edu-flowchart-wrap {
+    margin: 0 0 1.25rem;
+    padding: 1rem 1.15rem 1.15rem;
+    border-radius: 1.15rem;
+    background: rgba(39, 11, 36, 0.95);
+    border: 1px solid rgba(244, 184, 228, 0.28);
+    box-shadow: inset 0 1px 0 rgba(255, 224, 245, 0.12);
+}
+
+.flowchart-header {
+    text-align: center;
+    margin-bottom: 0.85rem;
+}
+
+.flowchart-kicker {
+    display: inline-block;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.6875rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #b8d8f8;
+    background: rgba(184, 216, 248, 0.16);
+    border: 1px solid rgba(184, 216, 248, 0.34);
+    margin-bottom: 0.3rem;
+}
+
+.flowchart-title {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fdf6fb;
+}
+
+.edu-flowchart {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 0.35rem;
+}
+
+.flow-step {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+}
+
+.flow-card {
+    width: 100%;
+    padding: 0.78rem 0.55rem;
+    border-radius: 0.95rem;
+    background: linear-gradient(160deg, rgba(90, 27, 83, 0.96), rgba(55, 15, 51, 0.96));
+    border: 1px solid rgba(244, 184, 228, 0.38);
+    border-top: 3px solid #f4b8e4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.3rem;
+    box-shadow: 0 10px 22px rgba(8, 2, 7, 0.42), inset 0 1px 0 rgba(255, 224, 245, 0.18);
+}
+
+.flow-step.is-current .flow-card {
+    background: linear-gradient(160deg, rgba(108, 33, 100, 0.98), rgba(66, 18, 61, 0.97));
+    border-color: rgba(245, 211, 168, 0.68);
+    border-top-color: #f5d3a8;
+}
+
+.flow-logo {
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+    background: rgba(255, 248, 252, 0.95);
+    padding: 0.22rem;
+    border-radius: 50%;
+    border: 1.5px solid rgba(245, 211, 168, 0.65);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.flow-year {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #f5d3a8;
+    background: rgba(245, 211, 168, 0.16);
+    border: 1px solid rgba(245, 211, 168, 0.38);
+}
+
+.flow-step.is-current .flow-year {
+    color: #240821;
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    border-color: transparent;
+}
+
+.flow-age {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #fdf6fb;
+}
+
+.flow-stage {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #b8d8f8;
+}
+
+.flow-school {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fdf6fb;
+}
+
+.flow-connector {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    padding: 0;
+}
+
+.flow-arrow {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #f5d3a8;
+}
+
+/* Education table layout and columns */
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 34rem;
+    color: #fdf6fb;
+    box-shadow: 0 10px 24px rgba(8, 2, 7, 0.38);
+}
+
+.edu-table th,
+.edu-table td {
+    border: 1px solid rgba(244, 184, 228, 0.32);
+    padding: 1rem 1.05rem;
+    vertical-align: top;
+}
+
+.edu-table th {
+    background: linear-gradient(135deg, rgba(102, 31, 94, 0.98), rgba(74, 21, 67, 0.98));
+    color: #f5d3a8;
+    font-size: 0.84rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-align: center;
+    box-shadow: inset 0 1px 0 rgba(255, 224, 245, 0.22);
+}
+
+.edu-table td {
+    text-align: left;
+}
+
+.edu-table tbody tr td {
+    background: linear-gradient(160deg, rgba(78, 22, 72, 0.94), rgba(50, 13, 46, 0.95));
+    box-shadow: inset 0 1px 0 rgba(255, 224, 245, 0.14);
+}
+
+.edu-table th:first-child,
+.edu-table td:first-child {
+    width: 10.5rem;
+    font-size: 0.9rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.edu-table th:last-child,
+.edu-table td:last-child {
+    text-align: center;
+    vertical-align: middle;
+    width: 11.5rem;
+}
+
+.year-cell-stack {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.age-subtext {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f5d3a8;
+    line-height: 1.25;
+}
+
+/* School media, captions, and year badges */
+.school-media-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.5rem;
+}
+
+.edu-table img {
+    display: block;
+    position: relative;
+    z-index: 2;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.65rem;
+    border: 2px solid rgba(245, 211, 168, 0.58);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.edu-table img:hover,
+.edu-table img:focus-visible {
+    border-color: #f4b8e4;
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.48);
+}
+
+.map-spot-list {
+    list-style: disc;
+    margin: 0.15rem 0 0;
+    padding-left: 1.25rem;
+    font-size: 0.78rem;
+    line-height: 1.55;
+    color: #efe0ec;
+    text-align: left;
+}
+
+.map-spot-list li + li {
+    margin-top: 0.2rem;
+}
+
+.map-spot {
+    color: #b8d8f8;
+    font-weight: 700;
+}
+
+.place-name {
+    margin-top: 0.15rem;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fdf6fb;
+}
+
+.year-pill {
+    display: inline-block;
+    padding: 0.36rem 0.78rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #f5d3a8;
+    background: rgba(245, 211, 168, 0.16);
+    border: 1px solid rgba(245, 211, 168, 0.42);
+    white-space: nowrap;
+}
+
+.year-pill.current-year {
+    color: #240821;
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    border-color: transparent;
+}
+
+/* Academic result toggle and panel */
+.place-result-wrap {
+    margin-top: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.result-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.92rem;
+    border-radius: 999px;
+    border: 1px solid rgba(244, 184, 228, 0.52);
+    background: rgba(255, 255, 255, 0.09);
+    color: #fdf6fb;
+    font-size: 0.78rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.result-btn:hover,
+.result-btn:focus-visible,
+.result-btn.is-active {
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    color: #240821;
+    border-color: transparent;
+}
+
+.result-arrow {
+    font-size: 0.75rem;
+    line-height: 1;
+}
+
+.result-panel {
+    display: none;
+    width: 100%;
+    margin-top: 0.65rem;
+    padding: 0.75rem 0.95rem;
+    border-radius: 0.8rem;
+    background: rgba(31, 8, 28, 0.94);
+    border: 1px dashed rgba(245, 211, 168, 0.52);
+    font-size: 0.82rem;
+    color: #fdf6fb;
+    text-align: left;
+}
+
+.result-panel.is-open {
+    display: block;
+}
+
+.panel-badge {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #b8d8f8;
+    background: rgba(184, 216, 248, 0.16);
+    border: 1px solid rgba(184, 216, 248, 0.34);
+}
+
+.result-panel strong {
+    color: #f5d3a8;
+}
+
+.highlight-score {
+    color: #f4b8e4;
+    font-weight: 700;
+}
+
+.dean-text {
+    color: #f4b8e4;
+}
+
+.semester-grid {
+    list-style: none;
+    margin: 0.45rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+}
+
+.semester-grid li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.45rem 0.65rem;
+    border-radius: 0.6rem;
+    background: rgba(78, 22, 72, 0.84);
+    border: 1px solid rgba(244, 184, 228, 0.24);
+    font-size: 0.76rem;
+    color: #efe0ec;
+}
+
+/* Bottom previous / next navigation and back-to-top button */
+.bottom-nav-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.bottom-section-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+}
+
+.prev-page-btn,
+.next-page-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    border-radius: 999px;
+    color: #fdf6fb;
+    text-decoration: none;
+    transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.prev-page-btn {
+    padding: 0.68rem 1.15rem;
+    background: rgba(46, 14, 42, 0.9);
+    border: 1px solid rgba(184, 216, 248, 0.35);
+}
+
+.prev-page-btn:hover,
+.prev-page-btn:focus-visible {
+    background: rgba(66, 20, 60, 0.96);
+    border-color: #b8d8f8;
+}
+
+.prev-page-btn:hover .prev-page-title,
+.prev-page-btn:focus-visible .prev-page-title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.prev-page-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #b8d8f8;
+}
+
+.prev-page-title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #fdf6fb;
+}
+
+.prev-page-arrow {
+    font-weight: 700;
+    color: #b8d8f8;
+}
+
+.next-page-btn {
+    padding: 0.75rem 1.2rem;
+    background: rgba(34, 10, 31, 0.88);
+    border: 1px solid rgba(244, 184, 228, 0.35);
+}
+
+.next-page-btn:hover,
+.next-page-btn:focus-visible {
+    background: rgba(58, 18, 53, 0.95);
+    border-color: #f4b8e4;
+}
+
+.next-page-btn:hover .next-page-title,
+.next-page-btn:focus-visible .next-page-title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.next-page-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #f5d3a8;
+}
+
+.next-page-title {
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #f4b8e4;
+}
+
+.next-page-arrow {
+    font-weight: 700;
+    color: #f5d3a8;
+}
+
+.top-arrow-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.top-arrow-btn {
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+    border: 1px solid rgba(245, 211, 168, 0.45);
+    background: rgba(46, 14, 42, 0.92);
+    color: #f5d3a8;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(10, 2, 9, 0.35);
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.top-arrow-btn:hover,
+.top-arrow-btn:focus-visible {
+    background: linear-gradient(135deg, #f4b8e4, #f5d3a8);
+    color: #240821;
+    border-color: transparent;
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1050px) {
+    .edu-flowchart {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.4rem;
+    }
+
+    .flow-connector {
+        padding: 0.1rem 0;
+    }
+
+    .flow-arrow {
+        display: inline-block;
+        transform: rotate(90deg);
+    }
+}
+
+@media (max-width: 950px) {
+    .top-summary-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 650px) {
+    .edu-wrapper {
+        padding: 1.15rem;
+    }
+
+    .page-section-title {
+        font-size: 2.35rem;
+    }
+
+    .semester-grid {
+        grid-template-columns: 1fr;
+    }
+}
