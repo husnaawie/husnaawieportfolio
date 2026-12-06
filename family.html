@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family | Nurul Husna</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="family.css">
+    <style>
+        /* Little Moments, Big Memories Arch Slider */
+        .moments-section {
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+
+        .moments-header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 18px;
+            flex-wrap: wrap;
+        }
+
+        .moments-heading {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0;
+        }
+
+        .moments-controls {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .moments-nav-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 1px solid #e2b6c4;
+            background: #fff7fa;
+            color: #5a182d;
+            font-size: 16px;
+            line-height: 1;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .moments-nav-btn:hover {
+            background: #5a182d;
+            color: #fff7fa;
+            border-color: #5a182d;
+            transform: translateY(-1px);
+        }
+
+        .moments-slider-track {
+            display: flex;
+            flex-direction: row;
+            gap: 18px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 8px 4px 16px;
+            scrollbar-width: thin;
+            scrollbar-color: #c9859b #fff4f8;
+        }
+
+        .moments-slider-track::-webkit-scrollbar {
+            height: 7px;
+        }
+
+        .moments-slider-track::-webkit-scrollbar-track {
+            background: #fff4f8;
+            border-radius: 999px;
+        }
+
+        .moments-slider-track::-webkit-scrollbar-thumb {
+            background: #c9859b;
+            border-radius: 999px;
+        }
+
+        /* Arch-top card shape with soft rounded bottom corners */
+        .moment-arch-card {
+            flex: 0 0 215px;
+            margin: 0;
+            background: #fff8fa;
+            border: 1.5px solid #ecc4d1;
+            border-radius: 120px 120px 22px 22px;
+            padding: 12px 12px 14px;
+            text-align: center;
+            box-shadow: 0 6px 16px rgba(90, 24, 45, 0.06);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .moment-arch-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 22px rgba(90, 24, 45, 0.12);
+        }
+
+        .moment-arch-frame {
+            width: 100%;
+            aspect-ratio: 3 / 4;
+            overflow: hidden;
+            border-radius: 110px 110px 16px 16px;
+            background: #f7e4ea;
+        }
+
+        .moment-arch-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .moment-arch-card:hover .moment-arch-img {
+            transform: scale(1.04);
+        }
+
+        .moment-arch-caption {
+            margin: 10px 4px 2px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #4a1525;
+        }
+
+        @media (max-width: 600px) {
+            .moment-arch-card {
+                flex: 0 0 175px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Full-width scrolling welcome banner box at the very top -->
+    <div class="marquee-full-wrap">
+        <div class="marquee-inner">
+            <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
+                IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; &bull; &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; &bull; &nbsp;&nbsp; UITM SEGAMAT
+            </marquee>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <!-- Main content container -->
+        <main class="content-area">
+            <!-- Top navigation, brand label, live clock, and text size buttons -->
+            <header class="top-summary-box">
+                <div class="top-brand-stack">
+                    <span class="brand-tag">NURUL HUSNA</span>
+                    <span class="brand-code-plain">2024413404</span>
+                </div>
+
+                <nav class="top-nav-list" aria-label="Main navigation">
+                    <a href="index.html" class="top-nav-link">HOME</a>
+                    <a href="biodata.html" class="top-nav-link">BIODATA</a>
+                    <a href="education.html" class="top-nav-link">EDUCATION</a>
+                    <a href="experience.html" class="top-nav-link">EXPERIENCE</a>
+                    <a href="family.html" class="top-nav-link active" aria-current="page">FAMILY</a>
+                    <a href="gallery.html" class="top-nav-link">GALLERY</a>
+                    <a href="contact.html" class="top-nav-link">CONTACT</a>
+                </nav>
+
+                <div class="top-controls">
+                    <div class="clock-inline" aria-live="polite">
+                        <span id="date" class="clock-date-txt">Sun, 06 Dec 2026</span>
+                        <span class="clock-sep" aria-hidden="true">&bull;</span>
+                        <span id="time" class="clock-time-txt">08:21:00 PM</span>
+                    </div>
+
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </header>
+
+            <section id="family" class="section active-section">
+                <h2 class="page-section-title">&#10022; Family</h2>
+
+                <!-- Top family photo with italic line above and happiness note below -->
+                <div class="family-top-wrap">
+                    <p class="family-intro-line">
+                        <svg class="love-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        <span>The people who make my life meaningful.</span>
+                    </p>
+
+                    <img src="family1.jpg" alt="Abdullah Zawawi Family" class="family-top-img clickable-photo">
+
+                    <div class="family-top-note-box">
+                        <p class="family-top-note">
+                            The greatest and source of happiness.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pink horizontal divider line followed by Meet My Family -->
+                <hr class="pink-divider">
+
+                <div class="meet-family-section">
+                    <h3 class="meet-family-heading">
+                        <svg class="love-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        <span>Meet My Family</span>
+                    </h3>
+
+                    <!-- Family member cards (Boxes 1 to 6) -->
+                    <div class="family-mini-grid">
+                        <!-- Box 1: Father -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family2.jpg" alt="Abdullah Zawawi bin Md Sum" class="mini-card-img clickable-photo">
+                                <span class="family-role">Father</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Abdullah Zawawi bin Md Sum</li>
+                                <li><strong>Age:</strong> 55</li>
+                                <li><strong>Occupation:</strong> Assistant Land Officer, Kluang</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-father')" aria-expanded="false" aria-controls="note-father">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-father" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for my Father</p>
+                                <p class="special-note-text">&ldquo;Thank you for your quiet strength, hard work, and steady guidance. You have shown me what showing up looks like, and I am so lucky to have you in my corner.&rdquo;</p>
+                            </div>
+                        </article>
+
+                        <!-- Box 2: Mother -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family3.jpg" alt="Nolizah binti Zakaria" class="mini-card-img clickable-photo">
+                                <span class="family-role">Mother</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Nolizah binti Zakaria</li>
+                                <li><strong>Age:</strong> 57</li>
+                                <li><strong>Occupation:</strong> Housewife</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-mother')" aria-expanded="false" aria-controls="note-mother">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-mother" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for my Mother</p>
+                                <p class="special-note-text">&ldquo;Thank you for your endless care, warmth, and patience. You have a way of making everything feel okay, and your love is the foundation of our home.&rdquo;</p>
+                            </div>
+                        </article>
+
+                        <!-- Box 3: 1st Sister -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family4.jpg" alt="Nurul Najwa binti Abdullah Zawawi" class="mini-card-img clickable-photo">
+                                <span class="family-role">1<sup>st</sup> Sister</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Nurul Najwa binti Abdullah Zawawi</li>
+                                <li><strong>Age:</strong> 27</li>
+                                <li><strong>Occupation:</strong> Senior Clerk</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-sister1')" aria-expanded="false" aria-controls="note-sister1">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-sister1" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for my 1<sup>st</sup> Sister</p>
+                                <p class="special-note-text">&ldquo;Thank you for the laughs, the talks, and always understanding me. Having you as my sister is one of life's greatest gifts.&rdquo;</p>
+                            </div>
+                        </article>
+
+                        <!-- Box 4: Brother -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family5.jpg" alt="Muhammad Zikri bin Abdullah Zawawi" class="mini-card-img clickable-photo">
+                                <span class="family-role">Brother</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Muhammad Zikri bin Abdullah Zawawi</li>
+                                <li><strong>Age:</strong> 25</li>
+                                <li><strong>Occupation:</strong> Despatch / Runner</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-brother')" aria-expanded="false" aria-controls="note-brother">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-brother" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for my Brother</p>
+                                <p class="special-note-text">&ldquo;Thank you for having my back, sharing the good times and the chaotic ones, and always being someone I can count on.&rdquo;</p>
+                            </div>
+                        </article>
+
+                        <!-- Box 5: 2nd Sister -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family6.jpg" alt="Nurul Nabihah binti Abdullah Zawawi" class="mini-card-img clickable-photo">
+                                <span class="family-role">2<sup>nd</sup> Sister</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Nurul Nabihah binti Abdullah Zawawi</li>
+                                <li><strong>Age:</strong> 23</li>
+                                <li><strong>Occupation:</strong> Student</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-sister2')" aria-expanded="false" aria-controls="note-sister2">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-sister2" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for my 2<sup>nd</sup> Sister</p>
+                                <p class="special-note-text">&ldquo;Thank you for the laughs, the talks, and always understanding me. Having you as my sister is one of life's greatest gifts.&rdquo;</p>
+                            </div>
+                        </article>
+
+                        <!-- Box 6: Me -->
+                        <article class="family-mini-card">
+                            <div class="mini-card-top">
+                                <img src="family7.jpg" alt="Nurul Husna binti Abdullah Zawawi" class="mini-card-img clickable-photo">
+                                <span class="family-role">Me</span>
+                            </div>
+                            <ul class="family-detail-list">
+                                <li><strong>Name:</strong> Nurul Husna binti Abdullah Zawawi</li>
+                                <li><strong>Age:</strong> 20</li>
+                                <li><strong>Occupation:</strong> Student</li>
+                            </ul>
+                            <button type="button" class="special-note-btn" onclick="toggleSpecialNote(this, 'note-me')" aria-expanded="false" aria-controls="note-me">
+                                <svg class="note-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                                <span>Special Note</span>
+                            </button>
+                            <div id="note-me" class="special-note-panel" hidden>
+                                <p class="special-note-label">Special Note for My Family</p>
+                                <p class="special-note-text">&ldquo;I am so proud and thankful to call you my family. Thank you for always cheering me on and making every moment together special. Wherever life takes us, you will always be my home. I love you all.&rdquo;</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Horizontal divider, Little Moments, Big Memories heading, and single-row arch slider -->
+                <hr class="pink-divider">
+
+                <div class="moments-section">
+                    <div class="moments-header-row">
+                        <h3 class="moments-heading">
+                            <svg class="love-line-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                            <span>Little Moments, Big Memories</span>
+                        </h3>
+
+                        <div class="moments-controls" aria-label="Slider navigation">
+                            <button type="button" class="moments-nav-btn" onclick="scrollMomentsSlider(-1)" title="Previous photos" aria-label="Previous photos">&lsaquo;</button>
+                            <button type="button" class="moments-nav-btn" onclick="scrollMomentsSlider(1)" title="Next photos" aria-label="Next photos">&rsaquo;</button>
+                        </div>
+                    </div>
+
+                    <div id="moments-slider" class="moments-slider-track">
+                        <figure class="moment-arch-card">
+                            <div class="moment-arch-frame">
+                                <img src="family8.jpg" alt="Family moment 1" class="moment-arch-img clickable-photo">
+                            </div>
+                            <figcaption class="moment-arch-caption">Good old days</figcaption>
+                        </figure>
+
+                        <figure class="moment-arch-card">
+                            <div class="moment-arch-frame">
+                                <img src="family9.jpg" alt="Family moment 2" class="moment-arch-img clickable-photo">
+                            </div>
+                            <figcaption class="moment-arch-caption">The day my sister got married</figcaption>
+                        </figure>
+
+                        <figure class="moment-arch-card">
+                            <div class="moment-arch-frame">
+                                <img src="family10.jpg" alt="Family moment 3" class="moment-arch-img clickable-photo">
+                            </div>
+                            <figcaption class="moment-arch-caption">My sister's engagement ceremony</figcaption>
+                        </figure>
+
+                        <figure class="moment-arch-card">
+                            <div class="moment-arch-frame">
+                                <img src="family11.jpg" alt="Family moment 4" class="moment-arch-img clickable-photo">
+                            </div>
+                            <figcaption class="moment-arch-caption">Rare moments when we're all together</figcaption>
+                        </figure>
+
+                        <figure class="moment-arch-card">
+                            <div class="moment-arch-frame">
+                                <img src="family12.jpg" alt="Family moment 5" class="moment-arch-img clickable-photo">
+                            </div>
+                            <figcaption class="moment-arch-caption">Partners in crime since day one</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Closing family quote below the photo cards -->
+                <blockquote class="family-bottom-quote">
+                    &ldquo;Home is wherever my family is, with small laughs, shared meals, and everyday moments that stay close to heart.&rdquo;
+                </blockquote>
+            </section>
+
+            <!-- Bottom Previous / Next section navigation & back-to-top button -->
+            <div class="bottom-nav-row">
+                <div class="bottom-section-links">
+                    <a href="experience.html" class="prev-page-btn">
+                        <span class="prev-page-arrow" aria-hidden="true">&larr;</span>
+                        <span class="prev-page-label">Previous Section</span>
+                        <span class="prev-page-title">Experience</span>
+                    </a>
+
+                    <a href="gallery.html" class="next-page-btn">
+                        <span class="next-page-label">Next Section</span>
+                        <span class="next-page-title">Gallery</span>
+                        <span class="next-page-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="top-arrow-wrap">
+                    <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                        &uarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Lightbox modal showing only the original image -->
+    <div id="family-lightbox" class="family-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Original photo view">
+        <div class="family-lightbox-box">
+            <button type="button" class="family-lightbox-close" onclick="closeFamilyLightbox()" aria-label="Close photo">&times;</button>
+            <img id="family-lightbox-img" src="" alt="" class="family-lightbox-img">
+        </div>
+    </div>
+
+    <script>
+        // Scroll Little Moments slider left or right within valid bounds
+        function scrollMomentsSlider(direction) {
+            const track = document.getElementById('moments-slider');
+            if (!track) return;
+            const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+            const target = Math.min(maxScroll, Math.max(0, track.scrollLeft + (235 * direction)));
+            track.scrollTo({
+                left: target,
+                behavior: 'smooth'
+            });
+        }
+
+        // Toggle individual special note panel inside a family card
+        function toggleSpecialNote(btnEl, panelId) {
+            const panelEl = document.getElementById(panelId);
+            if (!btnEl || !panelEl) return;
+
+            const isCurrentlyOpen = !panelEl.hasAttribute('hidden');
+            if (isCurrentlyOpen) {
+                panelEl.setAttribute('hidden', '');
+                panelEl.classList.remove('is-open');
+                btnEl.setAttribute('aria-expanded', 'false');
+                btnEl.classList.remove('is-active');
+            } else {
+                panelEl.removeAttribute('hidden');
+                panelEl.classList.add('is-open');
+                btnEl.setAttribute('aria-expanded', 'true');
+                btnEl.classList.add('is-active');
+            }
+        }
+
+        // Smooth scroll back to top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Update live date and 12-hour clock in the top header
+        function updateClock() {
+            const now = new Date();
+            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+            const dayName = days[now.getDay()];
+            const dayNum = String(now.getDate()).padStart(2, '0');
+            const monthName = months[now.getMonth()];
+            const yearNum = now.getFullYear();
+
+            const hours24 = now.getHours();
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const ampm = hours24 >= 12 ? 'PM' : 'AM';
+
+            let hours12 = hours24 % 12;
+            if (hours12 === 0) hours12 = 12;
+            const hoursStr = String(hours12).padStart(2, '0');
+
+            const dateEl = document.getElementById('date');
+            const timeEl = document.getElementById('time');
+
+            if (dateEl) {
+                dateEl.textContent = `${dayName}, ${dayNum} ${monthName} ${yearNum}`;
+            }
+            if (timeEl) {
+                timeEl.textContent = `${hoursStr}:${minutes}:${seconds} ${ampm}`;
+            }
+        }
+
+        // Cache original computed font sizes so text scaling stays proportional
+        const originalFontSizes = new WeakMap();
+        const textSelectors = [
+            'h2', 'h3', 'h4', 'p', 'span', 'a', 'button', 'li', 'th', 'td', 'caption', 'strong', 'blockquote', 'figcaption'
+        ].join(',');
+
+        function cacheOriginalFontSizes() {
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                if ((el.tagName === 'TD' || el.tagName === 'DIV') && el.children.length > 0) {
+                    return;
+                }
+                const computedSize = parseFloat(window.getComputedStyle(el).fontSize);
+                if (!Number.isNaN(computedSize)) {
+                    originalFontSizes.set(el, computedSize);
+                }
+            });
+        }
+
+        // Apply font scale in percentage steps (85% to 130%)
+        let currentFontPercent = 100;
+        function applyFontSize(percent) {
+            currentFontPercent = Math.min(130, Math.max(85, percent));
+            const scale = currentFontPercent / 100;
+
+            const elements = document.querySelectorAll(textSelectors);
+            elements.forEach((el) => {
+                const baseSize = originalFontSizes.get(el);
+                if (baseSize) {
+                    el.style.fontSize = (baseSize * scale) + 'px';
+                }
+            });
+        }
