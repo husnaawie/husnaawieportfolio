@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nurul Husna (HUSNAAWIE)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- 1. Full-width top marquee bar -->
+    <div class="marquee-full-wrap">
+        <div class="marquee-inner">
+            <marquee class="top-marquee" behavior="scroll" direction="left" scrollamount="5">
+               IMD318 - INTRODUCTION TO WEB CONTENT MANAGEMENT AND DESIGN &nbsp;&nbsp; &bull; &nbsp;&nbsp; NURUL HUSNA BINTI ABDULLAH ZAWAWI &nbsp;&nbsp; &bull; &nbsp;&nbsp; UITM SEGAMAT
+            </marquee>
+        </div>
+    </div>
+
+    <div class="page-wrapper top-nav-layout">
+        <!-- 2. Top summary box wrapping brand name, navigation, clock, and text size controls -->
+        <header class="top-summary-box">
+            <div class="top-brand-stack">
+                <span class="brand-tag">NURUL HUSNA</span>
+                <span class="brand-code-plain">2024413404</span>
+            </div>
+
+            <nav class="top-nav-list" aria-label="Main navigation">
+                <a href="index.html" class="top-nav-link">HOME</a>
+                <a href="biodata.html" class="top-nav-link">BIODATA</a>
+                <a href="education.html" class="top-nav-link">EDUCATION</a>
+                <a href="experience.html" class="top-nav-link">EXPERIENCE</a>
+                <a href="family.html" class="top-nav-link">FAMILY</a>
+                <a href="gallery.html" class="top-nav-link">GALLERY</a>
+                <a href="contact.html" class="top-nav-link active" aria-current="page">CONTACT</a>
+            </nav>
+
+            <div class="top-controls">
+                <div class="clock-inline" aria-live="polite">
+                    <span id="clock-date" class="clock-date-txt">Sat, 05 Dec 2026</span>
+                    <span class="clock-sep" aria-hidden="true">&bull;</span>
+                    <span id="clock-time" class="clock-time-txt">06:49:00 PM</span>
+                </div>
+
+                <div class="dock-buttons" role="group" aria-label="Font size controls">
+                    <button type="button" class="font-btn" onclick="changeFontSize(-1)" title="Decrease text size">A-</button>
+                    <button type="button" class="font-btn" onclick="resetFontSize()" title="Reset text size">A</button>
+                    <button type="button" class="font-btn" onclick="changeFontSize(1)" title="Increase text size">A+</button>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <section id="contact" class="section active-section">
+                <h2 class="page-section-title">&#10022; Get In Touch</h2>
+
+                <!-- Stacked layout for Direct info and Social media -->
+                <div class="contact-stack">
+                    <!-- Top card: Direct contact details -->
+                    <div class="contact-card direct-card">
+                        <div class="block-head">
+                            <span class="block-badge">01</span>
+                            <h3>Direct info</h3>
+                        </div>
+
+                        <div class="info-rows">
+                            <div class="info-row">
+                                <span class="info-badge">Email</span>
+                                <div class="info-action-group">
+                                    <span class="info-value" id="contact-email">husnaawie19@gmail.com</span>
+                                    <button type="button" class="copy-btn" data-copy-target="contact-email" aria-label="Copy email address">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="info-row info-blue">
+                                <span class="info-badge">Phone</span>
+                                <div class="info-action-group">
+                                    <span class="info-value" id="contact-phone">019-5888769</span>
+                                    <button type="button" class="copy-btn" data-copy-target="contact-phone" aria-label="Copy phone number">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="info-row info-gold">
+                                <span class="info-badge">Location</span>
+                                <span class="info-value">Segamat, Johor</span>
+                            </div>
+                        </div>
+
+                        <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+                    </div>
+
+                    <!-- Bottom card: Social media links (standalone icons, no tile boxes) -->
+                    <div class="contact-card socials-card">
+                        <div class="block-head">
+                            <span class="block-badge">02</span>
+                            <h3>Social media</h3>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://wa.me/60195888769" class="social-item tile-whatsapp" title="WhatsApp" aria-label="WhatsApp">
+                                <span class="social-icon-ring">
+                                    <img src="contact1.webp" alt="WhatsApp">
+                                </span>
+                                <span class="social-label">WhatsApp</span>
+                                <span class="social-sub">Direct chat &#8599;</span>
+                            </a>
+
+                            <a href="https://www.instagram.com/nhvsna_/" class="social-item tile-instagram" title="Instagram" aria-label="Instagram">
+                                <span class="social-icon-ring">
+                                    <img src="contact3.png" alt="Instagram">
+                                </span>
+                                <span class="social-label">Instagram</span>
+                                <span class="social-sub">@nhvsna_ &#8599;</span>
+                            </a>
+
+                            <a href="https://www.tiktok.com/@nhusnaz._" class="social-item tile-tiktok" title="TikTok" aria-label="TikTok">
+                                <span class="social-icon-ring">
+                                    <img src="contact4.webp" alt="TikTok">
+                                </span>
+                                <span class="social-label">TikTok</span>
+                                <span class="social-sub">@nhusnaz._ &#8599;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Previous & next section navigation + back-to-top button at bottom -->
+            <div class="bottom-nav-row">
+                <div class="bottom-section-links">
+                    <a href="gallery.html" class="prev-page-btn" onclick="goNextPage(event, 'gallery.html')">
+                        <span class="prev-page-arrow" aria-hidden="true">&larr;</span>
+                        <span class="prev-page-label">Previous Section</span>
+                        <span class="prev-page-title">Gallery</span>
+                    </a>
+
+                    <a href="index.html" class="next-page-btn" onclick="goNextPage(event, 'index.html')">
+                        <span class="next-page-label">Back to</span>
+                        <span class="next-page-title">Home</span>
+                        <span class="next-page-arrow" aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="top-arrow-wrap">
+                    <button type="button" class="top-arrow-btn" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+                        &uarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- Page footer -->
+            <footer>
+                <p>
+                    Copyright &copy; 2026 NURUL HUSNA BINTI ABDULLAH ZAWAWI.
+                    All Rights Reserved.
+                </p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const dateStr = now.toLocaleDateString('en-MY', {
+                weekday: 'short',
+                day: '2-digit',
+                month: 'short',
+                year: 'numeric'
+            });
+
+            const timeStr = now.toLocaleTimeString('en-MY', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            });
+
+            const dateEl = document.getElementById('clock-date');
+            const timeEl = document.getElementById('clock-time');
+
+            if (dateEl) dateEl.textContent = dateStr;
+            if (timeEl) timeEl.textContent = timeStr;
+        }
+
+        let currentFontPercent = 100;
+        function changeFontSize(step) {
+            currentFontPercent = Math.min(130, Math.max(85, currentFontPercent + (step * 10)));
+            document.documentElement.style.fontSize = currentFontPercent + '%';
+        }
+
+        function resetFontSize() {
+            currentFontPercent = 100;
+            document.documentElement.style.fontSize = '100%';
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function goNextPage(event, targetUrl) {
+            event.preventDefault();
+            document.body.classList.add('slide-next-out');
+            setTimeout(() => {
+                window.location.href = targetUrl;
+            }, 260);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            updateClock();
+            setInterval(updateClock, 1000);
+
+            const copyButtons = document.querySelectorAll('.copy-btn');
+            const feedbackEl = document.getElementById('copy-feedback');
+
+            copyButtons.forEach((btn) => {
+                btn.addEventListener('click', async () => {
+                    const targetId = btn.getAttribute('data-copy-target');
+                    const targetEl = document.getElementById(targetId);
+                    if (!targetEl) return;
+
+                    const textToCopy = targetEl.textContent.trim();
+                    try {
+                        await navigator.clipboard.writeText(textToCopy);
+                        const originalLabel = btn.textContent;
+                        btn.textContent = 'Copied';
+                        if (feedbackEl) {
+                            feedbackEl.textContent = `Copied "${textToCopy}" to clipboard.`;
+                        }
+                        setTimeout(() => {
+                            btn.textContent = originalLabel;
+                        }, 1600);
+                    } catch {
+                        if (feedbackEl) {
+                            feedbackEl.textContent = `Value: ${textToCopy}`;
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
